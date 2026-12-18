@@ -5,6 +5,10 @@ arquitectura, eventos y experiencias comerciales.
 
 ## Aircraft Experience — A380
 
+
+https://github.com/user-attachments/assets/c02415dd-4e11-4776-83c3-b1cd4c27829d
+
+
 [▶ Ver demostración de 120 segundos](./NEDUTEZ_A380_GitHub_120s%20%281%29.mp4)
 
 - Recorridos virtuales 360°.
